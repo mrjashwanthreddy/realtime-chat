@@ -1,8 +1,6 @@
-![Real-time Chat — Java 21   /   STOMP   /   SockJS](docs/banner.svg)
+![Live Chat · Java 21   /   STOMP   /   SockJS](docs/cover.svg)
 
-<p align="center">
-  <a href="#how-it-works">How it works</a> &nbsp; · &nbsp; <a href="#run-locally"><strong>Run locally</strong></a> &nbsp; · &nbsp; <a href="#try-it">Try it</a> &nbsp; · &nbsp; <a href="https://github.com/mrjashwanthreddy">Developer profile ↗</a>
-</p>
+<p align="center"><a href="#how-it-works">How it works</a>　 /　 <a href="#run-locally"><strong>Run locally</strong></a>　 /　 <a href="#try-it">Try it</a>　 /　 <a href="https://github.com/mrjashwanthreddy#selected-projects">All six projects ↗</a></p>
 
 Open two browser tabs, send a message in one and watch it appear in both. This small Spring Boot application shows exactly how **one STOMP message reaches multiple subscribers**.
 
@@ -64,4 +62,4 @@ If Send stays disabled, check the browser console for blocked CDN scripts and in
 
 ---
 
-**[Jashwanth Reddy Karumudi](https://github.com/mrjashwanthreddy)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/jashwanth-java-developer/) &nbsp; · &nbsp; Next project → [MCP Help Desk](https://github.com/mrjashwanthreddy/mcpserverremote)
+[Jashwanth Reddy Karumudi](https://github.com/mrjashwanthreddy) · [LinkedIn](https://www.linkedin.com/in/jashwanth-java-developer/)　 ·　 **[Next · Race Engineer →](https://github.com/mrjashwanthreddy/f1-telemetry-app)**
